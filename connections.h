@@ -1,0 +1,3 @@
+#ifdef CONNECTIONS_H
+#define NCONNECTIONS 1024
+#endif
